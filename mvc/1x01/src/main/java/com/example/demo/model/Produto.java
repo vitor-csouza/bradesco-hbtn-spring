@@ -1,21 +1,19 @@
 package com.example.demo.model;
 
-public class Usuario {
+public class Produto {
 
     private Long id;
     private String nome;
-    private String email;
+    private double preco;
 
-    public Usuario() {
+    public Produto() {
     }
 
-    public Usuario(Long id, String nome, String email) {
+    public Produto(Long id, String nome, double preco) {
         this.id = id;
         this.nome = nome;
-        this.email = email;
+        this.preco = preco;
     }
-
-    // Getters e setters
 
     public Long getId() {
         return id;
@@ -33,11 +31,11 @@ public class Usuario {
         this.nome = nome;
     }
 
-    public String getEmail() {
-        return email;
+    public double getPreco() {
+        return preco;
     }
 
-    public void setEmail(String email) {
-        this.email = email;
+    public void setPreco(double preco) {
+        this.preco = preco;
     }
 }
